@@ -24,7 +24,7 @@ SITE = ROOT / "docs" / "data"
 PLATFORMS = {"airbnb": airbnb}
 DROP_GUARD = 0.8  # a platform returning < 80% of its recent normal count is treated as partly blocked
 MISS_RUNS = 2    # a listing counts as delisted only after this many full scans in a row without it
-DETAIL_FIELDS = ("guests", "bedrooms", "beds", "baths", "license_mentions", "description_text", "page", "details_fetched")
+DETAIL_FIELDS = ("guests", "bedrooms", "beds", "baths", "property_type", "license_mentions", "description_text", "page", "details_fetched")
 DETAIL_MAX_AGE_DAYS = 25  # scans are monthly, so every listing page is re-read each scan (license numbers get added)
 DETAIL_MAX_PER_RUN = 500
 GUARD_RUNS = 4   # "recent normal" = the highest count among this many previous runs
@@ -198,7 +198,7 @@ def build_site(recs, parcels, runs):
                  "lat", "lng", "confidence", "dist_ft", "parcels_within_300ft", "ACCOUNTNO", "ParcelNumb",
                  "OWNERNAME", "ONELINEOWN", "OWNERSTREE", "OWNERCITY", "OWNERSTATE", "OWNERZIP", "PROPERTYLO", "SUBDIVISIO", "TAXDISTRIC", "ACCOUNTTYP", "area",
                  "TOTALACTUA", "ft_to_town", "candidates", "first_seen", "last_seen", "active", "delisted_on", "missed",
-                 "search_windows", "guests", "bedrooms", "beds", "baths", "license_mentions", "page", "details_fetched",
+                 "search_windows", "guests", "bedrooms", "beds", "baths", "property_type", "license_mentions", "page", "details_fetched",
                  "delist_reason", "still_listed_on"]
     last = runs[-1]["date"] if runs else None
     recent = [r for r in recs if r["active"] or (r.get("delisted_on") and r["delisted_on"] >= _weeks_ago(last, 26))]
