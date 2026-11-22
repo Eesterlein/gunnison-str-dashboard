@@ -4,7 +4,7 @@ A free, self-updating (monthly) dashboard of short-term rental listings (stays o
 
 **Live demo:** https://eesterlein.github.io/gunnison-str-dashboard/
 
-Demo sign-in: username `demo`, password `gunnison-str-2026`. The sign-in is a placeholder. All data shown is public assessor and listing information, and the data files can be reached directly. Replace it with real authentication before production use.
+> **Keep this repository private.** Each source is public, but the matched dataset links named owners and mailing addresses to rental listings, and low-confidence matches can name the wrong owner. The sign-in page is a placeholder, not security: anyone with the site URL can download the data files. Do not re-enable a public GitHub Pages site for this repo.
 
 ## What it does
 
