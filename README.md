@@ -1,10 +1,12 @@
-# Gunnison STR Monitor
+# Gunnison STR Monitor (public demo)
 
 A free, self-updating (monthly) dashboard of short-term rental listings (stays of 30 days or less) in **unincorporated Gunnison County, Colorado**. Each listing is matched to a county assessor account and parcel.
 
 **Live demo:** https://eesterlein.github.io/gunnison-str-dashboard/
 
-> **Keep this repository private.** Each source is public, but the matched dataset links named owners and mailing addresses to rental listings, and low-confidence matches can name the wrong owner. The sign-in page is a placeholder, not security: anyone with the site URL can download the data files. Do not re-enable a public GitHub Pages site for this repo.
+This is the public demo: Airbnb listings plus public county parcel data, no vendor or staff data. An independent project, not an official Gunnison County system. Parcel matches come from Airbnb map pins, which Airbnb deliberately offsets, so a Low or Medium match can name the wrong owner. Treat matches as leads to verify.
+
+**Hosted edition.** This repo's monthly scan also feeds a hosted app (private repo `gunnison-str-app`, on DigitalOcean) with real accounts and private team workspaces. A team can upload its own Host Compliance export, confirm parcels, load a license list and download mail-merge letters, and only that team sees its data.
 
 ## What it does
 
@@ -72,11 +74,9 @@ See [RUNBOOK.md](RUNBOOK.md). GitHub emails the repo owner when a run fails, inc
 
 ## Roadmap
 
-- **Vrbo** (Phase 2). Vrbo blocks automated servers, so this needs a monthly job on a staff computer using a real browser.
+- **Vrbo** isn't scanned: it blocks automated access. In the hosted edition, Vrbo and other sites come from a team's Host Compliance export.
 - More platforms: Booking.com vacation homes and property-manager sites.
-- Staff "confirm parcel" for Low and Medium matches.
-- Registration upload and matching, and letter generation.
-- Real authentication.
+- Done in the hosted edition: staff "confirm parcel", license-list upload and matching, mail-merge letters, real accounts.
 
 ## Notes
 
