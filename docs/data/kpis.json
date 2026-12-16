@@ -263,5 +263,45 @@
    "inside a town": 924,
    "bad Airbnb geocode": 14
   }
+ },
+ {
+  "date": "2026-12-16",
+  "active_listings": 323,
+  "new_listings": 11,
+  "delisted": 2,
+  "likely_accounts": 71,
+  "unmatched": 5,
+  "missing_this_run": 0,
+  "by_confidence": {
+   "Low": 219,
+   "Medium": 74,
+   "High": 25,
+   "Unmatched": 5
+  },
+  "by_platform": {
+   "Airbnb": 323
+  },
+  "scraped_by_platform": {
+   "Airbnb": 1313
+  },
+  "platform_status": {
+   "airbnb": {
+    "ok": true,
+    "count": 1313
+   },
+   "airbnb_details": {
+    "ok": true,
+    "count": 21,
+    "pages": {
+     "ok": 19,
+     "removed": 2
+    }
+   }
+  },
+  "excluded": {
+   "outside county": 2,
+   "inside a town": 972,
+   "bad Airbnb geocode": 21
+  }
  }
 ]
